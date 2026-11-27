@@ -1,0 +1,25 @@
+
+{
+  "name": "USDТ Experimental Token List",
+  "timestamp": "2026-11-27T00:00:00.000Z",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "keywords": [
+    "BNB Smart Chain",
+    "experimental",
+    "independent token"
+  ],
+  "tokens": [
+    {
+      "chainId": 56,
+      "address": "0xdC4717EaF0ef4119d4eEA2024E91C84aec1E6d21",
+      "name": "USDТ",
+      "symbol": "USDT",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/vavilovsergey259-maker/usdt-token-info/main/logo.png"
+    }
+  ]
+}
